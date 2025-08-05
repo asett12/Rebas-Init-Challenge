@@ -1,1 +1,1 @@
-"Hello Fit Interns!"
+"Hello Git Interns!"
